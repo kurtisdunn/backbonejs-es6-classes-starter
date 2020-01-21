@@ -1,24 +1,22 @@
+import './scss/main.scss';
 import Router from './router';
 
-const App = {
+const AppContainer = {
   Collections: {},
   Models: {},
   Views: {}
 };
 
 class App {
-
   constructor () {
     new Router();
     if (this.debug()) {
       window.App = App;
     }
   }
-
   debug (){
     return true;
   }
-
 }
 
 //- start app --------------------
@@ -26,4 +24,4 @@ class App {
   new App();
 })();
 
-export default { App };
+export default { AppContainer };
